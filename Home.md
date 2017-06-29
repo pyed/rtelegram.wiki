@@ -102,4 +102,5 @@ Shows this a help message.
 Shows version numbers.
 
 # Known issues
-If you send too many commands in a short period of time the bot may stop responding because Telegram has a limit on how many messages a bot is allowed to send in a given time frame, the `-no-live` flag can be used to go easy on that limit.
+* If you send too many commands in a short period of time the bot may stop responding because Telegram has a limit on how many messages a bot is allowed to send in a given time frame, the `-no-live` flag can be used to go easy on that limit.
+* Only `linux, macOS, Windows` are supported for now.
