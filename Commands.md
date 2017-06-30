@@ -1,4 +1,3 @@
-## Commands
 These are the commands that will be available for you through the bot
 
 - `list` or `li`
