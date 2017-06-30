@@ -1,5 +1,3 @@
-# Notifications
-
 You can setup `rtelegram` to notify you whenever a torrent gets completed, that is done by making `rTorrent` log completed torrents to a file and pointing `rtelegram` to that file through the `-completed-torrents-logfile` flag.
 
 ### rTorrent side.
