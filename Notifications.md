@@ -5,7 +5,8 @@ You can setup `rtelegram` to notify you whenever a torrent gets completed, that 
 You need to add the following to your `rtorrent.rc` file.
 ```
 # Log completed torrents
-method.set_key = event.download.finished, log_completed,"execute.nothrow=bash, -c, (cat, echo >>, /path/to/com_log , $d.name=)"
+method.set_key = event.download.finished, log_completed, \
+	"execute.nothrow = sh, -c, \"echo >> /path/to/completed.log \\\"$0\\\"\", $d.name="
 ```
 make sure to change `/path/to/com_log` to something real, and restart rTorrent to reload the new settings.
 
