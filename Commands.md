@@ -28,7 +28,7 @@ Lists torrents that are actively uploading or downloading.
 Lists torrents with with errors along with the error message.
 
 - `sort` or `so`
-Manipulate the sorting of the aforementioned commands, Call it without arguments for more. 
+Manipulate the sorting of the aforementioned commands, Call it without arguments for more info. 
 
 - `trackers` or `tr`
 Lists all the trackers along with the number of torrents.
@@ -61,7 +61,7 @@ Takes one or more torrent's IDs to delete them.
 Takes one or more torrent's IDs to delete them and their data.
 
 - `stats` or `sa`
-Shows Transmission's stats.
+Shows some stats.
 
 - `speed` or `ss`
 Shows the upload and download speeds.
