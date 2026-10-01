@@ -1,3 +1,5 @@
+> **rtelegram v2:** see [Completion notifications](https://github.com/pyed/rtelegram#completion-notifications) in the README. v2 also requires `-notify-chat-id`; send `/whoami` in the chat that should receive notifications to see its ID. The rest of this page describes rtelegram v1.
+
 You can setup `rtelegram` to notify you whenever a torrent gets completed, that is done by making `rTorrent` log completed torrents to a file and pointing `rtelegram` to that file through the `-completed-torrents-logfile` flag.
 
 ### rTorrent side.

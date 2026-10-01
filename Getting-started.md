@@ -1,3 +1,5 @@
+> **rtelegram v2:** see [Set up](https://github.com/pyed/rtelegram#set-up) in the README. v2 prefers numeric Telegram user IDs in `RT_MASTERS`, and `/whoami` shows yours. The rest of this page describes rtelegram v1.
+
 # How to setup a new Telegram bot
 First you need to have a Telegram account with a `Username`, It's a unique name that starts with `@`, You can set it in the settings area of your Telegram if you haven't already.
 
@@ -10,7 +12,7 @@ After that you'll get a message with your new bot URL and an HTTP API token.
 # Kick it off.
 Now you just execute `rtelegram` and set the flag `-token=` to the bot's token, and the flag `-master=` to your own Telegram Username *NOT the bot's username that ends with `bot`* e.g.
 
-`rtelegram -token=294691344:AAE0YNeGDlKnwNPG6XcXOPCe4EG5xpLEdYY -master=Adam`
+`rtelegram -token=123456789:YOUR_BOT_TOKEN -master=Adam`
 
 if you've rTorrent running with `scgi_port = localhost:5000` in your `rtorrent.rc` file it will connect, you can now go to your bot and send `/help` to get a list of commands.
 
