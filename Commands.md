@@ -1,4 +1,4 @@
-> **rtelegram v2:** the current command list is in the [README](https://github.com/pyed/rtelegram#commands). v2 refers to torrents by the hash prefix that lists show, not by list position, and `deldata` needs `-data-root` and the form `deldata HASH confirm`. The rest of this page describes rtelegram v1.
+> **Current rtelegram (v3):** the command list is in the [README](https://github.com/pyed/rtelegram#commands). Lists now have buttons for every torrent, commands refer to torrents by the hash prefix that lists show rather than by list position, and `deldata` needs `-data-root`. The rest of this page describes rtelegram v1.
 
 These are the commands that will be available for you through the bot
 

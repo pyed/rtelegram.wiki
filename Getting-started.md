@@ -1,4 +1,4 @@
-> **rtelegram v2:** see [Set up](https://github.com/pyed/rtelegram#set-up) in the README. v2 prefers numeric Telegram user IDs in `RT_MASTERS`, and `/whoami` shows yours. The rest of this page describes rtelegram v1.
+> **Current rtelegram (v3):** see [Set up](https://github.com/pyed/rtelegram#set-up) in the README. Numeric Telegram user IDs are preferred in `RT_MASTERS`, and `/whoami` shows yours. The rest of this page describes rtelegram v1.
 
 # How to setup a new Telegram bot
 First you need to have a Telegram account with a `Username`, It's a unique name that starts with `@`, You can set it in the settings area of your Telegram if you haven't already.
